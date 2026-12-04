@@ -1,0 +1,54 @@
+{
+  "record_fields": {
+    "id": "Unique note identifier.",
+    "lang": "Language code: tr or en.",
+    "region": "Numbering and address conventions: TR, US or UK.",
+    "scenario": "Shopping situation in which the note was written.",
+    "stratum": "Primary sampling label, or CLEAN for a note with no entities.",
+    "frame": "Template identifier. The /long/ segment identifies a long note.",
+    "locality": "Reference province, city or town used to compose the note.",
+    "shape": "Underlying address layout, or null for other strata.",
+    "noise": "List of applied variations. An empty list indicates none.",
+    "text": "Final note, including any typing variations.",
+    "entities": "Ordered, non-overlapping labelled spans in text."
+  },
+  "entity_fields": {
+    "label": "One of the labels below.",
+    "start": "Inclusive absolute Unicode code-point offset in text.",
+    "end": "Exclusive absolute Unicode code-point offset in text.",
+    "text": "Exact substring text[start:end] of the record.",
+    "components": "ADDRESS only. Ordered components with absolute start and end, type and protected."
+  },
+  "labels": {
+    "PERSON": "Person name. Titles, apostrophe suffixes and possessives stay outside the span. A Turkish suffix attached without an apostrophe belongs to the word.",
+    "ADDRESS": "Private address. Intervening prose splits an address into separate spans. Component separators can be inside the address span.",
+    "EMAIL": "Personal email address. Bare store domains are unlabelled.",
+    "PHONE": "Personal phone number including its formatting.",
+    "ID_NUMBER": "National or passport identifier. Its identifying cue stays outside the span."
+  },
+  "component_types": {
+    "neighbourhood": "Neighbourhood name and any designator.",
+    "street": "Street name and designator.",
+    "house_number": "House number and any prefix.",
+    "building": "Named building or site.",
+    "block": "Building block.",
+    "floor": "Floor designation.",
+    "unit": "Apartment or flat designation.",
+    "district": "Administrative district.",
+    "province": "Province name.",
+    "city": "City or town name.",
+    "state": "State abbreviation.",
+    "country": "Country designation, when present.",
+    "postcode": "Postal code."
+  },
+  "protected": "Boolean. True for province, city, state and country components. These geographic components are excluded from letter-level typo injection. Whole-note case or diacritic changes can still affect their spelling.",
+  "noise_tags": {
+    "lower": "Whole-note lowercase with structured values handled separately.",
+    "upper": "Whole-note uppercase with structured values handled separately.",
+    "ascii": "Turkish diacritics folded to ASCII.",
+    "typo_prose": "Letter swap, deletion or doubling in prose.",
+    "typo_value": "Letter swap, deletion or doubling in a name, street or building.",
+    "spacing": "Irregular spacing or omitted final period.",
+    "phone_format": "Alternate phone separators or prefix."
+  }
+}
