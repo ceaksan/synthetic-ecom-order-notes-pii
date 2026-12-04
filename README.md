@@ -84,6 +84,6 @@ and indicate any changes.
 
 ## Citation
 
-Ceyhun Aksan (ceaksan). Synthetic ecommerce notes with PII spans (Turkish and English). Version 1.0.1 (2026). [Dataset (all versions)](https://doi.org/10.5281/zenodo.24836986).
+Ceyhun Aksan (ceaksan). Synthetic ecommerce notes with PII spans (Turkish and English). Version 1.0.2 (2026). [Dataset (all versions)](https://doi.org/10.5281/zenodo.24836986).
 
 Version-specific DOIs are listed on the Zenodo record; v1.0.0: [10.5281/zenodo.24836987](https://doi.org/10.5281/zenodo.24836987).
