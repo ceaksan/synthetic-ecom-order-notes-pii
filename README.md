@@ -1,5 +1,7 @@
 # Synthetic ecommerce notes with PII spans (Turkish and English)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24836986.svg)](https://doi.org/10.5281/zenodo.24836986)
+
 A synthetic dataset for evaluating personal-information detection in ecommerce messages. It contains 500 Turkish and 500 English notes across nine scenarios. Each language has 400 short notes and 100 long notes.
 
 A frame is a message template with slots for values such as names, addresses and order references.
@@ -82,4 +84,6 @@ and indicate any changes.
 
 ## Citation
 
-Ceyhun Aksan (ceaksan). Synthetic ecommerce notes with PII spans (Turkish and English). Version 1.0.0 (2026). [Dataset release](https://github.com/ceaksan/synthetic-ecom-order-notes-pii).
+Ceyhun Aksan (ceaksan). Synthetic ecommerce notes with PII spans (Turkish and English). Version 1.0.1 (2026). [Dataset (all versions)](https://doi.org/10.5281/zenodo.24836986).
+
+Version-specific DOIs are listed on the Zenodo record; v1.0.0: [10.5281/zenodo.24836987](https://doi.org/10.5281/zenodo.24836987).
