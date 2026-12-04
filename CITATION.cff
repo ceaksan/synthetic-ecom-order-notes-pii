@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this dataset when you use it."
+type: dataset
+title: "Synthetic ecommerce notes with PII spans (Turkish and English)"
+version: "1.0.0"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+authors:
+  - given-names: Ceyhun
+    family-names: Aksan
+    alias: ceaksan
+url: "https://github.com/ceaksan/synthetic-ecom-order-notes-pii"
+abstract: "Synthetic Turkish and English ecommerce notes with character-level PII spans. Each language contains 400 short notes and 100 long notes."
+keywords: ["pii", "ner", "synthetic", "ecommerce", "turkish", "english", "token-classification"]
